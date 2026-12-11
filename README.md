@@ -1,9 +1,9 @@
-# Nom de l'application
+# Wirequartz
 
-Phrase choc : ...
+Phrase choc : une application ou tu peux créer et partager tes idées
 
 - Type de projet : application application
-- Auteur : ...
+- Auteur : Eden Lafranchise
 
 ## 1. L'analyse des besoins
 
@@ -44,7 +44,7 @@ Ce qui est important pour ce public : avoir plusieurs possibilités et un systè
 
 - **La hiérarchie visuelle** : l'actions de faire une nouvelle page, le seul bouton qui va être différent des autres buttons principaux (couleurs différentes, font aussi probablement, grosseur du font aussi)
 
-- **Le design simple et constant** (quels éléments restent identiques partout : boutons, couleurs, polices ?) : menu seulement-le default est sur mode sombre, mais tu peut le changer en plusieurs thème différent
+- **Le design simple et constant** : menu seulement - le default est sur mode sombre, mais tu peut le changer en plusieurs thème différent, le seul chose 
 
 - **La performance** : si tu décore une page un peut trop (surtout si c'est pas limité), évite d'ajouter beaucoup trop de détails quand tu fais une pages, si ton appareil est moins performant
 
@@ -66,15 +66,15 @@ Insérez l'image ici AAAAAAAAAAAAAAAAAAAAAAAA
 
 ## 4. La maquette
 
-- Schéma de navigation : 
+- Schéma de navigation : AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
 
-Insérez l'image ici AAAAAAAAAAAAAAAAAAA
+Insérez l'image icI
 
 - Écran principal :
 
-Insérez l'image ici (téléphone) AAAAAAAAAAAA
+Insérez l'image ici (téléphone) AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
 
-Insérez l'image ici (ordinateur) AAAAAAAAAAAAAAA
+Insérez l'image ici (ordinateur) AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
 
 ## 5. Le plan de développement
 
@@ -83,53 +83,53 @@ Insérez l'image ici (ordinateur) AAAAAAAAAAAAAAA
 - Tâche : faire une wireframes
 - Tâche : avoir des idées
 - Tâche : planification
-- Intervenants : ...AAAAAAAAA
-- Livrable de fin de phase : ...AAAAAAAAA
+- Intervenants : designer web
+- Livrable de fin de phase : produit théorique
 
 ### Production
 
 - Tâche : faire des tests 
 - Tâche : faire le design de l'interface
 - Tâche : faire la programmation
-- Intervenants : ...AAAAAAAAAAAA
-- Livrable de fin de phase : ...AAAAAAAAAA
+- Intervenants : designer web, programmeur, testeurs
+- Livrable de fin de phase : site est fait mais non poli
 
 ### Postproduction
 
 - Tâche : corrections des problèmes (bogues)
-- Tâche : faire
-- Tâche : ...
-- Intervenants : ...AAAAAAAAA
-- Livrable de fin de phase : ...AAAAAAAAAAAA
+- Tâche : faire de l'optimisation
+- Tâche : mise en ligne
+- Intervenants : programmeur
+- Livrable de fin de phase : site terminer, prêt à publié
 
 ### Opération
 
-- Tâche : ...
-- Tâche : ...
-- Tâche : ...
-- Intervenants : ...AAAAAAAAAAAAAA
-- Livrable (ou mesure de succès) : ...AAAAAAAAAAA
+- Tâche : soutien aux utulisateurs
+- Tâche : mises a jour (sécurité, nouvelle options)
+- Tâche : analyse des statistiques
+- Intervenants : agents de soutiens
+- Livrable (ou mesure de succès) : ajout de fonctions
 
 ### Les risques
 
-- Risque 1 : ... (solution : ...)
-- Risque 2 : ... (solution : ...)
+- Risque 1 : data breach (solution : faire plusieurs mise a jours de sécurité)
+- Risque 2 : les serveurs on des problèmes (solution : faire en sorte que ce ne se passe pas, souvent vérifier)
 
 ## 6. Le plan de financement
 
 | Palier | Récompense |
 |---|---|
-| 1 | ... |
-| 2 | ... |
-| 3 | ... |
+| 1 | Ton user va être en gold (peut être changer si voulu) - tu va avoir un fond limité seulement au récompense (peut être changer si voulu) - premium pour 1 ans - ton user va être dans la support list|
+| 2 | Ton user va être en silver (peut être changer si voulu) - tu va avoir un fond limité seulement au récompense (peut être changer si voulu) - premium pour 3 mois - ton user va être dans la support list|
+| 3 | Ton user va être en bronze (peut être changer si voulu) - tu va avoir un fond limité seulement au récompense (peut être changer si voulu) - ton user va être dans la support list|
 
-- Promotion de la campagne (1 stratégie) : ... (pourquoi elle rejoint le public cible : ...)
+- Promotion de la campagne (1 stratégie) : le référencement (pourquoi elle rejoint le public cible : les personnes qui veulent une application similaire vont pouvoir la trouver quand il feront des recherches similaire)
 
 ## 7. La conclusion
 
-- Ce qui rend le projet innovant : ...
-- Ce qui le distingue de la concurrence : ...
-- Pourquoi il pourrait attirer des contributeurs : ...
+- Ce qui rend le projet innovant : une application qui mélange plusieurs options et choix et les rends possibles à une seule place
+- Ce qui le distingue de la concurrence : plus d'options pour personnalisé et de projet
+- Pourquoi il pourrait attirer des contributeurs : il voudrait surement une nouvelle application qui propose plusieurs possibilité
 
 ## 8. Sources et crédits
 
