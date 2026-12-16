@@ -139,6 +139,7 @@ moodboard :
 
 ## 8. Sources et crédits
 
+- moodboard, par Eden Lafranchise
 - schéma de navigation, par Eden Lafranchise
 - ordi, par Eden Lafranchise
 - téléphone, par Eden Lafranchise
