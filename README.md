@@ -64,9 +64,9 @@ Ce qui est important pour ce public : avoir plusieurs possibilités et un systè
 
 ## 4. La maquette
 
-- Schéma de navigation : AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+- Schéma de navigation : 
 
-Insérez l'image icI
+schéma-site.png
 
 - Écran principal :
 
