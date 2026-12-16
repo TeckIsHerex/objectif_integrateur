@@ -58,6 +58,9 @@ Ce qui est important pour ce public : avoir plusieurs possibilités et un systè
 
 moodboard : 
 
+<img width="3287" height="2009" alt="image" src="https://github.com/user-attachments/assets/465e1e38-f111-42f7-aec6-1643069864e1" />
+
+
 - Palette (nommez l'ambiance, ex. : Sunset Miami vibe) : Bleu Ciel (peut-être changer)
     - Quel est le lien avec le projet ? le nom de notre site est wirequartz, un quartz est supposé être clair
 - Typographies : robot mono, robot condensed
