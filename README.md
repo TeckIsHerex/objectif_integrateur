@@ -2,7 +2,7 @@
 
 Phrase choc : une application ou tu peux créer et partager tes idées
 
-- Type de projet : application application
+- Type de projet : application 
 - Auteur : Eden Lafranchise
 
 ## 1. L'analyse des besoins
