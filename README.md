@@ -66,7 +66,8 @@ Ce qui est important pour ce public : avoir plusieurs possibilités et un systè
 
 - Schéma de navigation : 
 
-[/schéma-site.png](https://github.com/TeckIsHerex/objectif_integrateur/blob/main/sch%C3%A9ma-site.png?raw=true)
+<img width="908" height="418" alt="image" src="https://github.com/user-attachments/assets/91b151b4-8563-4678-8437-f980d870a8e3" />
+
 
 - Écran principal :
 
