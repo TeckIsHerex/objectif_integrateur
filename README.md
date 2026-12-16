@@ -66,7 +66,7 @@ Ce qui est important pour ce public : avoir plusieurs possibilités et un systè
 
 - Schéma de navigation : 
 
-schéma-site.png
+/schéma-site.png
 
 - Écran principal :
 
