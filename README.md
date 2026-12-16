@@ -73,7 +73,8 @@ Ce qui est important pour ce public : avoir plusieurs possibilités et un systè
 
 Insérez l'image ici (téléphone) AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
 
-Insérez l'image ici (ordinateur) AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+Insérez l'image ici (ordinateur) <img width="3287" height="2009" alt="image" src="https://github.com/user-attachments/assets/f1a44fde-a49b-4c08-a91b-c44a3eba8a4c" />
+
 
 ## 5. Le plan de développement
 
