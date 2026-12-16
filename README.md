@@ -56,13 +56,11 @@ Ce qui est important pour ce public : avoir plusieurs possibilités et un systè
 
 ## 3. La direction artistique (moodboard)
 
-Insérez l'image ici AAAAAAAAAAAAAAAAAAAAAAAA
-
-- Palette (nommez l'ambiance, ex. : Sunset Miami vibe) : ...
-    - Quel est le lien avec le projet? ...
-- Typographies (au moins 2 graisses) : ... (titres), ... (texte)
-    - Quel est le lien avec le projet? ...
-- Ton et ambiance : ...
+- Palette (nommez l'ambiance, ex. : Sunset Miami vibe) : light (peut être changer)
+    - Quel est le lien avec le projet? le nom de notre site est wirequartz, quartz est supposer est claire
+- Typographies (au moins 2 graisses) : roboto mono, roboto condensed
+    - Quel est le lien avec le projet? : une typographie simple et facile à lire, mais pas la défault non plus
+- Ton et ambiance : calme
 
 ## 4. La maquette
 
