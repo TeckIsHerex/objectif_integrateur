@@ -71,9 +71,10 @@ Ce qui est important pour ce public : avoir plusieurs possibilités et un systè
 
 - Écran principal :
 
-Insérez l'image ici (téléphone) AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+(téléphone) <img width="1835" height="2720" alt="image" src="https://github.com/user-attachments/assets/cdaef0be-3c60-4373-8dbe-ba14a49512e3" />
 
-Insérez l'image ici (ordinateur) <img width="3287" height="2009" alt="image" src="https://github.com/user-attachments/assets/f1a44fde-a49b-4c08-a91b-c44a3eba8a4c" />
+
+(ordinateur) <img width="3287" height="2009" alt="image" src="https://github.com/user-attachments/assets/f1a44fde-a49b-4c08-a91b-c44a3eba8a4c" />
 
 
 ## 5. Le plan de développement
@@ -133,5 +134,7 @@ Insérez l'image ici (ordinateur) <img width="3287" height="2009" alt="image" sr
 
 ## 8. Sources et crédits
 
-- « Titre de l'image », par ..., [Source](lien), [Licence](lien)
-- Contenu généré par IA : outil et version, requête utilisée : ...
+- schéma de navigation, par Eden Lafranchise
+- ordi, par Eden Lafranchise
+- téléphone, par Eden Lafranchise
+
